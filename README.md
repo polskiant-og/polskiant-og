@@ -24,7 +24,8 @@ I don't know what im doing right now
 - [2 Minecraft Modpacks]
 - [Mod for bonelab]
 
-## Links
+------------------------------
+
+## For More info and contact:
 
 - https://polskiant-og.github.io/
-- https://polskiant.itch.io/
