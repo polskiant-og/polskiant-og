@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm PolskiAnt
 
-<!--
-**polskiant-og/polskiant-og** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Small indie developer from Poland.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Game development
+- Mods
+- Roblox games
+- Minecraft modpacks
+- Been making Scratch games
+- Lua / Luau
+- JavaScript
+- Blender (very basic)
+
+## Current project:
+
+I don't know what im doing right now
+
+## Featured projects
+
+- [Nyctophobia - 20 seconds game jam]
+- [AntBot - bot on discord]
+- [2 Minecraft Modpacks]
+- [Mod for bonelab]
+
+## Links
+
+- https://polskiant-og.github.io/
+- https://polskiant.itch.io/
