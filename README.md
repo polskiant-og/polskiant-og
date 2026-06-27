@@ -13,19 +13,8 @@ Small indie developer from Poland.
 - JavaScript
 - Blender (very basic)
 
-## Current project:
-
-I don't know what im doing right now
-
-## Featured projects
-
-- [Nyctophobia - 20 seconds game jam]
-- [AntBot - bot on discord]
-- [2 Minecraft Modpacks]
-- [Mod for bonelab]
-
 ------------------------------
 
-## For More info and contact:
+## Visit site for more info and contact:
 
 - https://polskiant-og.github.io/
